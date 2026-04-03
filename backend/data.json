@@ -1,0 +1,249 @@
+{
+  "temperature": 30.7,
+  "humidity": 58,
+  "smoke": 49,
+  "fire": false,
+  "pump": false,
+  "logs": [
+    {
+      "time": "2026-04-03T08:02:20.286Z",
+      "temperature": 30.7,
+      "humidity": 58,
+      "smoke": 49,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T08:02:17.277Z",
+      "temperature": 30.1,
+      "humidity": 58,
+      "smoke": 47,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T08:02:14.270Z",
+      "temperature": 29.6,
+      "humidity": 58,
+      "smoke": 47,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T08:02:11.266Z",
+      "temperature": 30.1,
+      "humidity": 58,
+      "smoke": 46,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T08:02:08.259Z",
+      "temperature": 29.9,
+      "humidity": 58,
+      "smoke": 45,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T08:02:05.258Z",
+      "temperature": 30,
+      "humidity": 58,
+      "smoke": 46,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T08:02:02.257Z",
+      "temperature": 29.6,
+      "humidity": 58,
+      "smoke": 44,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T08:01:59.251Z",
+      "temperature": 29.4,
+      "humidity": 59,
+      "smoke": 44,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T08:01:56.244Z",
+      "temperature": 29.9,
+      "humidity": 59,
+      "smoke": 42,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T08:01:53.239Z",
+      "temperature": 29.6,
+      "humidity": 58,
+      "smoke": 41,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T08:01:50.240Z",
+      "temperature": 29.1,
+      "humidity": 58,
+      "smoke": 43,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:28:02.246Z",
+      "temperature": 43.1,
+      "humidity": 32,
+      "smoke": 73,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:59.237Z",
+      "temperature": 43.6,
+      "humidity": 32,
+      "smoke": 71,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:56.226Z",
+      "temperature": 44,
+      "humidity": 32,
+      "smoke": 68,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:53.226Z",
+      "temperature": 44.4,
+      "humidity": 33,
+      "smoke": 67,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:50.219Z",
+      "temperature": 44.3,
+      "humidity": 32,
+      "smoke": 66,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:47.215Z",
+      "temperature": 43.7,
+      "humidity": 32,
+      "smoke": 64,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:44.203Z",
+      "temperature": 43.1,
+      "humidity": 32,
+      "smoke": 62,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:41.192Z",
+      "temperature": 43.6,
+      "humidity": 33,
+      "smoke": 60,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:38.178Z",
+      "temperature": 44,
+      "humidity": 33,
+      "smoke": 61,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:35.167Z",
+      "temperature": 43.5,
+      "humidity": 32,
+      "smoke": 59,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:32.155Z",
+      "temperature": 43.9,
+      "humidity": 32,
+      "smoke": 59,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:29.154Z",
+      "temperature": 44,
+      "humidity": 32,
+      "smoke": 58,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:26.142Z",
+      "temperature": 43.4,
+      "humidity": 32,
+      "smoke": 60,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:23.136Z",
+      "temperature": 43,
+      "humidity": 32,
+      "smoke": 57,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:20.134Z",
+      "temperature": 43.5,
+      "humidity": 32,
+      "smoke": 55,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:17.135Z",
+      "temperature": 43.7,
+      "humidity": 31,
+      "smoke": 53,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:14.127Z",
+      "temperature": 43.3,
+      "humidity": 31,
+      "smoke": 53,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:11.119Z",
+      "temperature": 42.7,
+      "humidity": 31,
+      "smoke": 51,
+      "fire": false,
+      "pump": false
+    },
+    {
+      "time": "2026-04-03T07:27:08.107Z",
+      "temperature": 42.6,
+      "humidity": 31,
+      "smoke": 52,
+      "fire": false,
+      "pump": false
+    }
+  ]
+}
